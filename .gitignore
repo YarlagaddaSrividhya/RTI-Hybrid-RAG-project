@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# Qdrant database
+RTI_qdrant_hybrid/.lock
+RTI_qdrant_hybrid/collection/0/
+
+# Temporary files
+*.log
+.DS_Store
